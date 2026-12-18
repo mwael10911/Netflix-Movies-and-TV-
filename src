@@ -1,0 +1,10 @@
+Netflix-Project/
+│
+├── Dataset/
+│   ├── netflix_titles.csv
+│   └── README.md
+│
+├── Dashboard/
+│   └── Netflix_Dashboard.twbx
+│
+└── README.md
